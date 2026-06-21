@@ -1,0 +1,11 @@
+### 社員登録のテスト
+POST http://localhost:8080/employees
+Content-Type: application/json
+
+{
+  "name": "田中 次郎",
+  "department": "営業部"
+}
+
+### 社員削除のテスト（ID: 2 を削除する）
+DELETE http://localhost:8080/employees/2
